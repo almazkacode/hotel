@@ -2,13 +2,15 @@
 
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#site-nav');
-const narrowScreen = window.matchMedia('(max-width: 56rem)');
+const aboutMenu = navigation.querySelector('.nav-about');
+const narrowScreen = window.matchMedia('(max-width: 1200px)');
 
 function isMenuOpen() {
   return menuButton.getAttribute('aria-expanded') === 'true';
 }
 
 function setMenuOpen(isOpen) {
+  if (!isOpen) aboutMenu.open = false;
   menuButton.setAttribute('aria-expanded', String(isOpen));
 }
 
@@ -21,6 +23,7 @@ navigation.addEventListener('click', (event) => {
 });
 
 function closeMenuOutside(event) {
+  if (!aboutMenu.contains(event.target)) aboutMenu.open = false;
   if (!isMenuOpen()) return;
   if (menuButton.contains(event.target) || navigation.contains(event.target)) return;
   setMenuOpen(false);
@@ -30,7 +33,13 @@ document.addEventListener('click', closeMenuOutside);
 document.addEventListener('focusin', closeMenuOutside);
 
 document.addEventListener('keydown', (event) => {
-  if (event.key !== 'Escape' || !isMenuOpen()) return;
+  if (event.key !== 'Escape') return;
+  if (aboutMenu.open) {
+    aboutMenu.open = false;
+    aboutMenu.querySelector('summary').focus();
+    return;
+  }
+  if (!isMenuOpen()) return;
   setMenuOpen(false);
   menuButton.focus();
 });

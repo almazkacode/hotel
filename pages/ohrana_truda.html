@@ -8,7 +8,7 @@
       content="Гостиница «Никольская» в центре Павлова. Номера, кафе-бар, контакты и бронирование."
     />
     <meta name="theme-color" content="#f8efe2" />
-    <title>Бронирование — гостиница «Никольская»</title>
+    <title>Охрана труда — гостиница «Никольская»</title>
     <link rel="icon" href="../assets/images/favicon.ico" />
     <link
       rel="preload"
@@ -55,10 +55,21 @@
         <nav class="site-nav" id="site-nav" aria-label="Главная навигация">
           <div class="site-nav__links">
             <a href="../index.html">Главная</a>
-            <a href="../nomera/index.html">Номера</a>
-            <a href="../bar/index.html">Кафе-бар</a>
-            <a href="../otzivi/index.html">Отзывы</a>
-            <a href="../kontakty/index.html">Контакты</a>
+            <details class="nav-about">
+              <summary>О нас</summary>
+              <div class="nav-about__links">
+                <a href="../index.html#about">О Гостинице</a>
+                <a href="./uslugi.html">Услуги</a>
+                <a href="./pravila1.html">Правила заселения</a>
+                <a href="./pravila2.html">Правила проживания</a>
+                <a href="./rekvizity.html">Реквизиты</a>
+                <a href="./ohrana_truda.html" aria-current="page">Охрана труда</a>
+              </div>
+            </details>
+            <a href="./nomera.html">Номера</a>
+            <a href="./bar.html">Кафе-бар</a>
+            <a href="./otzivi.html">Отзывы</a>
+            <a href="../index.html#directions">Контакты</a>
           </div>
         </nav>
         <a class="header-phone" href="tel:+78317121074">
@@ -72,45 +83,36 @@
       <div class="wrap interior">
         <nav class="breadcrumbs" aria-label="Хлебные крошки">
           <a href="../index.html">Главная</a><span aria-hidden="true">/</span
-          ><span aria-current="page">Бронирование</span>
+          ><span aria-current="page">Охрана труда</span>
         </nav>
-        <div class="page-heading"><h1>Бронирование</h1></div>
-        <div class="prose">
-          <a class="button" href="tel:+78317121074"
-            >Позвонить администратору <span aria-hidden="true">↗</span></a
-          >
-
-          <p>
-            Заявку на размещение в гостинице вы можете оставить, позвонив по телефону:
-            <strong><a href="tel:+78317121074">+7 (831-71) 2-10-74</a></strong
-            >.
-          </p>
-
-          <p>
-            Бронирование осуществляется круглосуточно. Бронирование номеров –
-            <strong>бесплатно</strong>.<br />
-          </p>
-
-          <p>
-            Мы строго следим за бронированием и обязательно созвонимся с Вами за день до заезда.
-          </p>
-
-          <p>
-            <strong><br />Оплата</strong>
-          </p>
-
-          <p>Мы предлагаем различные варианты оплаты:</p>
-
-          <p>
-            - <strong>Без предоплаты</strong> - оплата наличными или по банковской карте в гостинице
-            при размещении;
-          </p>
-
-          <p>
-            - <strong>Предоплата</strong> - по безналичному расчёту для юридических лиц (оригиналы
-            документов: счёт, акт выполненных работ будут отправлены вам на почтовый адрес вашей
-            организации почтой после оказания услуг).
-          </p>
+        <div class="page-heading"><h1>Охрана труда</h1></div>
+        <div class="prose prose--wide">
+          <div class="gallery gallery--documents">
+            <figure>
+              <a data-gallery href="../assets/images/hotel-10.jpg"
+                ><img loading="lazy" src="../assets/images/hotel-39.jpg" alt="Перечень мероприятий"
+              /></a>
+              <figcaption>Перечень мероприятий</figcaption>
+            </figure>
+            <figure>
+              <a data-gallery href="../assets/images/hotel-68.jpg"
+                ><img
+                  loading="lazy"
+                  src="../assets/images/hotel-26.jpg"
+                  alt="Ведомость 1-я страница"
+              /></a>
+              <figcaption>Ведомость 1-я страница</figcaption>
+            </figure>
+            <figure>
+              <a data-gallery href="../assets/images/hotel-52.jpg"
+                ><img
+                  loading="lazy"
+                  src="../assets/images/hotel-28.jpg"
+                  alt="Ведомость 2-я страница"
+              /></a>
+              <figcaption>Ведомость 2-я страница</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </main>
@@ -122,15 +124,14 @@
         </div>
         <nav aria-label="Разделы сайта">
           <a href="../index.html">Главная</a>
-          <a href="../nomera/index.html">Номера</a><a href="../bar/index.html">Кафе-бар</a
-          ><a href="../otzivi/index.html">Отзывы</a><a href="../kontakty/index.html">Контакты</a
-          ><a href="../bronirovanie/index.html" aria-current="page">Бронирование</a>
+          <a href="./nomera.html">Номера</a><a href="./bar.html">Кафе-бар</a
+          ><a href="./otzivi.html">Отзывы</a><a href="../index.html#directions">Контакты</a>
         </nav>
         <nav aria-label="Информация для гостей">
-          <a href="../info/index.html">О гостинице</a><a href="../uslugi/index.html">Услуги</a
-          ><a href="../pravila1/index.html">Правила заселения</a
-          ><a href="../pravila2/index.html">Правила проживания</a
-          ><a href="../ohrana_truda/index.html">Охрана труда</a>
+          <a href="./uslugi.html">Услуги</a
+          ><a href="./pravila1.html">Правила заселения</a
+          ><a href="./pravila2.html">Правила проживания</a
+          ><a href="./ohrana_truda.html" aria-current="page">Охрана труда</a>
         </nav>
       </div>
     </footer>

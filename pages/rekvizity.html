@@ -8,7 +8,7 @@
       content="Гостиница «Никольская» в центре Павлова. Номера, кафе-бар, контакты и бронирование."
     />
     <meta name="theme-color" content="#f8efe2" />
-    <title>Услуги — гостиница «Никольская»</title>
+    <title>Реквизиты — гостиница «Никольская»</title>
     <link rel="icon" href="../assets/images/favicon.ico" />
     <link
       rel="preload"
@@ -55,10 +55,21 @@
         <nav class="site-nav" id="site-nav" aria-label="Главная навигация">
           <div class="site-nav__links">
             <a href="../index.html">Главная</a>
-            <a href="../nomera/index.html">Номера</a>
-            <a href="../bar/index.html">Кафе-бар</a>
-            <a href="../otzivi/index.html">Отзывы</a>
-            <a href="../kontakty/index.html">Контакты</a>
+            <details class="nav-about">
+              <summary>О нас</summary>
+              <div class="nav-about__links">
+                <a href="../index.html#about">О Гостинице</a>
+                <a href="./uslugi.html">Услуги</a>
+                <a href="./pravila1.html">Правила заселения</a>
+                <a href="./pravila2.html">Правила проживания</a>
+                <a href="./rekvizity.html" aria-current="page">Реквизиты</a>
+                <a href="./ohrana_truda.html">Охрана труда</a>
+              </div>
+            </details>
+            <a href="./nomera.html">Номера</a>
+            <a href="./bar.html">Кафе-бар</a>
+            <a href="./otzivi.html">Отзывы</a>
+            <a href="../index.html#directions">Контакты</a>
           </div>
         </nav>
         <a class="header-phone" href="tel:+78317121074">
@@ -72,36 +83,44 @@
       <div class="wrap interior">
         <nav class="breadcrumbs" aria-label="Хлебные крошки">
           <a href="../index.html">Главная</a><span aria-hidden="true">/</span
-          ><span aria-current="page">Услуги</span>
+          ><span aria-current="page">Реквизиты</span>
         </nav>
-        <div class="page-heading"><h1>Услуги</h1></div>
-        <div class="prose">
+        <div class="page-heading"><h1>Реквизиты</h1></div>
+        
+
+          <p>Индивидуальный предприниматель Смирнова Марина Васильевна.</p>
+
+          <p>Свидетельство о государственной регистрации серия 52 № 001578033 от 02.02.2004 г.</p>
+
           <p>
-            Для комфортного проживания гостиница предоставляет гостям следующий
-            <strong>перечень бесплатных услуг</strong>:
+           Номер реестровой записи в Едином реестре объектов классификации в сфере туристической индустрии ФСА - С522024019706
           </p>
 
-          <ul>
-            <li>Служба бронирования, приёма и размещения – круглосуточно;</li>
-            <li>Регистрация/размещение иностранных граждан;</li>
-            <li>Free Wi-Fi на всей территории гостиницы;</li>
-            <li>Городская телефонная связь и офисные услуги (факс, ксерокс);</li>
-            <li>Кабельное телевидение;</li>
-            <li>Ежедневная уборка номеров;</li>
-            <li>Смена постельного белья – 1 раз в 5 дней (или по просьбе гостя);</li>
-            <li>Смена полотенец – 1 раз в 3 дня (или по просьбе гостя);</li>
-            <li>Предоставление фена, утюга, иголок, ниток;</li>
-            <li>Предоставление кипятка, одного комплекта посуды и столовых приборов;</li>
-            <li>Пользование мини-холодильниками и сейфами в отдельных номерах гостиницы;</li>
-            <li>Услуга «Звонок-будильник»;</li>
-            <li>Пользование медицинской аптечкой;</li>
-            <li>Вызов скорой помощи и других специальных служб;</li>
-            <li>Вызов такси;</li>
-            <li>Доставка в номер корреспонденции, адресованной потребителю;</li>
-            <li>Хранение багажа;</li>
-            <li>Возвращение забытых вещей;</li>
-            <li>Парковка бесплатная неохраняемая.</li>
-          </ul>
+          <div class="gallery gallery--documents">
+            <figure>
+              <a data-gallery href="../assets/images/certificate.jpg"
+                ><img
+                  loading="lazy"
+                  src="../assets/images/certificate.jpg"
+                  alt="Выписка из единого реестра"
+              /></a>
+            </figure>
+            
+          </div>
+
+          <p id="rekvizity"><strong>Банковские реквизиты:</strong></p>
+
+          <p>ИНН 525202170515</p>
+
+          <p>ОГРН 304525203300035</p>
+
+          <p>БИК  042202603</p>
+
+          <p>К/СЧЕТ 30101810900000000603</p>
+
+          <p>Р/СЧЕТ 40802810242360100758</p>
+
+          <p>ВОЛГО-ВЯТСКИЙ БАНК СБЕРБАНКА РОССИИ г.Н.Новгород</p>          
         </div>
       </div>
     </main>
@@ -113,16 +132,15 @@
         </div>
         <nav aria-label="Разделы сайта">
           <a href="../index.html">Главная</a>
-          <a href="../nomera/index.html">Номера</a><a href="../bar/index.html">Кафе-бар</a
-          ><a href="../otzivi/index.html">Отзывы</a><a href="../kontakty/index.html">Контакты</a
-          ><a href="../bronirovanie/index.html">Бронирование</a>
+          <a href="./nomera.html">Номера</a><a href="./bar.html">Кафе-бар</a
+          ><a href="./otzivi.html">Отзывы</a
+          ><a href="../index.html#directions">Контакты</a>
         </nav>
         <nav aria-label="Информация для гостей">
-          <a href="../info/index.html">О гостинице</a
-          ><a href="../uslugi/index.html" aria-current="page">Услуги</a
-          ><a href="../pravila1/index.html">Правила заселения</a
-          ><a href="../pravila2/index.html">Правила проживания</a
-          ><a href="../ohrana_truda/index.html">Охрана труда</a>
+          <a href="./uslugi.html">Услуги</a
+          ><a href="./pravila1.html">Правила заселения</a
+          ><a href="./pravila2.html">Правила проживания</a
+          ><a href="./ohrana_truda.html">Охрана труда</a>
         </nav>
       </div>
     </footer>

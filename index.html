@@ -56,11 +56,22 @@
 
         <nav class="site-nav" id="site-nav" aria-label="Главная навигация">
           <div class="site-nav__links">
-            <a href="./index.html">Главная</a>
-            <a href="./nomera/index.html">Номера</a>
-            <a href="./bar/index.html">Кафе-бар</a>
-            <a href="./otzivi/index.html">Отзывы</a>
-            <a href="./kontakty/index.html">Контакты</a>
+            <a href="./index.html" aria-current="page">Главная</a>
+            <details class="nav-about">
+              <summary>О нас</summary>
+              <div class="nav-about__links">
+                <a href="#about">О Гостинице</a>
+                <a href="./pages/uslugi.html">Услуги</a>
+                <a href="./pages/pravila1.html">Правила заселения</a>
+                <a href="./pages/pravila2.html">Правила проживания</a>
+                <a href="./pages/rekvizity.html">Реквизиты</a>
+                <a href="./pages/ohrana_truda.html">Охрана труда</a>
+              </div>
+            </details>
+            <a href="./pages/nomera.html">Номера</a>
+            <a href="./pages/bar.html">Кафе-бар</a>
+            <a href="./pages/otzivi.html">Отзывы</a>
+            <a href="#directions">Контакты</a>
           </div>
         </nav>
         <a class="header-phone" href="tel:+78317121074">
@@ -82,10 +93,7 @@
               <p class="hero__intro">Для тех, кто ценит уют, комфорт и внимание!</p>
             </div>
             <div class="actions">
-              <a class="button" href="#rooms">Узнать о номерах <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="#directions"
-                >Контакты <span aria-hidden="true">↗</span></a
-              >
+              <a class="button" href="./pages/nomera.html">Узнать о номерах <span aria-hidden="true">↗</span></a>
             </div>
           </div>
           <figure class="hero__photo">
@@ -102,64 +110,19 @@
           </figure>
         </section>
 
-        <section class="section about-section" aria-labelledby="about-title">
-          <div>
+        <section class="section" id="about" aria-labelledby="about-title">
+          <div class="section-heading">
             <h2 id="about-title">О гостинице</h2>
           </div>
-
           <div class="prose">
             <p>
-              Деловая поездка или небольшое путешествие – всё это начинается с выбора места, где вы
-              остановитесь. Если вашей целью является <strong>Павлово на Оке</strong>, мы предлагаем
-              вам гостиницу <strong>«Никольская»</strong>.
-            </p>
+             Добро пожаловать в гостиницу «Никольская»! Мы находимся в самом центре города Павлово Нижегородской области — города мастеров с богатой историей. Рядом находятся торговые центры, удобная транспортная развязка, а в нескольких минутах ходьбы — набережная Оки с живописными видами.
 
-            <p>
-              Отличительная черта гостиницы – это сочетание домашней обстановки и высокого уровня
-              сервиса. Если вы приехали в Павлово в гости, то в нашей гостинице вы найдёте всё
-              необходимое для отдыха, а если в командировку – то у нас вам будут предоставлены все
-              условия для эффективной работы.
-            </p>
-
-            <p>
-              Наша небольшая уютная гостиница имеет номера различных категорий:
-              <a href="./nomera/index.html#standart">двухместный стандарт</a>,
-              <a href="./nomera/index.html#komfort">двухместный комфорт</a> и
-              <a href="./nomera/index.html#komfort">люкс</a>.
-            </p>
-
-            <p><strong>В номерах:</strong></p>
-
-            <ul class="amenities">
-              <li>
-                <img src="./assets/images/wifi.png" alt="" loading="lazy" /><span>Free WiFi</span>
-              </li>
-              <li>
-                <img src="./assets/images/television.png" alt="" loading="lazy" /><span
-                  >LED TV</span
-                >
-              </li>
-              <li>
-                <img src="./assets/images/fridge.png" alt="" loading="lazy" /><span
-                  >Холодильник</span
-                >
-              </li>
-              <li>
-                <img src="./assets/images/air-conditioning.png" alt="" loading="lazy" /><span
-                  >Кондиционер</span
-                >
-              </li>
-              <li><img src="./assets/images/safe.png" alt="" loading="lazy" /><span>Сейф</span></li>
-            </ul>
-
-            <p>На первом этаже расположен <a href="./bar/index.html">кафе-бар</a>.</p>
-
-            <p>В 100 метрах от гостиницы расположена охраняемая платная стоянка.</p>
-
-            <p>
-              Отдыхайте, работайте, путешествуйте, а мы тем временем позаботимся о том, чтобы
-              создать вам все необходимые условия для времяпровождения в городе
-              <strong>Павлово – городе мастеров!</strong>
+             <p>Отсюда удобно начинать знакомство с городом: прогуляться по историческим улицам, заглянуть в краеведческий музей и выставочную галерею, сфотографироваться у памятников Павловскому лимону, кузнецу и гусиным боям.</p>
+              
+             <p>Наша гостиница — это место, где вы сможете перевести дух после насыщенного дня. Мы особенно дорожим домашней обстановкой и делаем всё, чтобы вы чувствовали себя как дома: тихо, чисто и по-настоящему уютно.</p>  
+              
+              <p>Приезжайте в командировку, на отдых или просто в гости — мы позаботимся о вашем комфорте.</p>
             </p>
           </div>
         </section>
@@ -167,12 +130,14 @@
         <section class="section" id="rooms" aria-labelledby="rooms-title">
           <div class="section-heading">
             <h2 id="rooms-title">Номера</h2>
-            <a class="text-link" href="nomera/index.html">Все номера</a>
+            <a class="button button--outline" href="./pages/nomera.html">
+              Все номера <span aria-hidden="true">→</span>
+            </a>
           </div>
           <div class="room-grid">
             <a
               class="room-card"
-              href="./nomera/index.html#standart"
+              href="./pages/nomera.html#standart"
               aria-labelledby="card-standart"
             >
               <div class="room-card__photo">
@@ -188,7 +153,7 @@
             </a>
             <a
               class="room-card"
-              href="./nomera/index.html#razdelniy"
+              href="./pages/nomera.html#razdelniy"
               aria-labelledby="card-razdelniy"
             >
               <div class="room-card__photo">
@@ -202,7 +167,7 @@
                 </div>
               </div>
             </a>
-            <a class="room-card" href="./nomera/index.html#komfort" aria-labelledby="card-komfort">
+            <a class="room-card" href="./pages/nomera.html#komfort" aria-labelledby="card-komfort">
               <div class="room-card__photo">
                 <img src="./assets/images/comfort-room.jpg" alt="" loading="lazy" />
               </div>
@@ -217,31 +182,63 @@
           </div>
         </section>
 
-        <section class="section cafe-section" aria-labelledby="cafe-title">
-          <img
-            src="./assets/images/cafe.jpg"
-            alt="Столики в кафе-баре гостиницы"
-            loading="lazy"
-            width="1280"
-            height="960"
-          />
-          <div>
-            <h2 id="cafe-title">Кафе-бар</h2>
+        <section class="section" id="booking" aria-labelledby="booking-title">
+          <div class="section-heading">
+            <h2 id="booking-title">Бронирование и оплата</h2>
+          </div>
+          <div class="prose">
             <p>
-              На первом этаже расположено уютное кафе, в меню которого входят блюда традиционной
-              русской кухни.
+              Чтобы забронировать номер, позвоните администратору. Мы принимаем звонки
+              круглосуточно. Бронирование бесплатное. За день до заезда мы позвоним вам, чтобы
+              подтвердить бронь.
             </p>
-            <a class="button button--outline" href="bar/index.html"
-              >Подробнее о кафе <span aria-hidden="true">↗</span></a
-            >
+            <p><a class="button" href="tel:+78317121074">Позвонить +7 (831-71) 2-10-74</a></p>
+            <h3>Как оплатить проживание</h3>
+            <ul>
+              <li>
+                <strong>Без предоплаты.</strong> При заселении можно оплатить проживание наличными
+                или банковской картой.
+              </li>
+              <li>
+                <strong>Для юридических лиц.</strong> Возможна оплата по безналичному расчёту.
+                После оказания услуг мы отправим оригиналы счёта и акта выполненных работ на
+                почтовый адрес вашей организации.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="cafe-title">
+          <div class="section-heading">
+            <h2 id="cafe-title">Кафе-бар</h2>
+            <a class="button button--outline" href="./pages/bar.html">
+              Подробнее о кафе <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="cafe-section">
+            <img
+              src="./assets/images/cafe.jpg"
+              alt="Столики в кафе-баре гостиницы"
+              loading="lazy"
+              width="1280"
+              height="960"
+            />
+            <div>
+              <p>
+               На первом этаже гостиницы работает кафе-бар, где подают сытные завтраки и блюда традиционной русской кухни. Здесь приятно неспешно позавтракать перед прогулкой по городу или собраться за уютным столиком с друзьями и близкими.
+              </p>
+              <p>
+              А если хочется отметить особенный повод — день рождения, юбилей или корпоративную встречу — мы с радостью организуем для вас банкет или фуршет. Наш зал вместит до 30 гостей и создаст идеальную атмосферу для вашего праздника.
+              </p>
+            </div>
           </div>
         </section>
         <section class="section" aria-labelledby="reviews-title">
           <div class="section-heading">
             <h2 id="reviews-title">Отзывы</h2>
-            <a class="text-link" href="otzivi/index.html"
-              >Все отзывы <span aria-hidden="true">↗</span></a
-            >
+            <a class="button button--outline" href="./pages/otzivi.html">
+              Все отзывы <span aria-hidden="true">→</span>
+            </a>
           </div>
           <div class="reviews-grid">
             <article class="review">
@@ -298,9 +295,15 @@
               </div>
               <div class="contact-row">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="m7 3 3 5-2.5 2a14 14 0 0 0 6.5 6.5l2-2.5 5 3c0 3-2 5-5 4C9 19 5 15 3 8c-1-3 1-5 4-5Z" />
+                  <path
+                    d="m7 3 3 5-2.5 2a14 14 0 0 0 6.5 6.5l2-2.5 5 3c0 3-2 5-5 4C9 19 5 15 3 8c-1-3 1-5 4-5Z"
+                  />
                 </svg>
-                <span><a href="tel:+78317121074">+7 (831-71) 2-10-74</a><br /><small>Круглосуточно</small></span>
+                <span
+                  ><a href="tel:+78317121074">+7 (831-71) 2-10-74</a><br /><small
+                    >Круглосуточно</small
+                  ></span
+                >
               </div>
             </address>
           </div>
@@ -317,18 +320,17 @@
       <div class="wrap footer-grid">
         <div>
           <a class="footer-brand" href="./index.html">Гостиница «Никольская»</a>
-          <p class="footer-copyright">Copyright © 2016 - 2026 ИП СМИРНОВА М.В.,</p>
+          <p class="footer-copyright">Copyright © 2016 - 2026 ИП СМИРНОВА М.В.</p>
         </div>
         <nav aria-label="Разделы сайта">
-          <a href="./nomera/index.html">Номера</a><a href="./bar/index.html">Кафе-бар</a
-          ><a href="./otzivi/index.html">Отзывы</a><a href="./kontakty/index.html">Контакты</a
-          ><a href="./bronirovanie/index.html">Бронирование</a>
+          <a href="./pages/nomera.html">Номера</a><a href="./pages/bar.html">Кафе-бар</a
+          ><a href="./pages/otzivi.html">Отзывы</a><a href="#directions">Контакты</a>
         </nav>
         <nav aria-label="Информация для гостей">
-          <a href="./info/index.html">О гостинице</a><a href="./uslugi/index.html">Услуги</a
-          ><a href="./pravila1/index.html">Правила заселения</a
-          ><a href="./pravila2/index.html">Правила проживания</a
-          ><a href="./ohrana_truda/index.html">Охрана труда</a>
+          <a href="./pages/uslugi.html">Услуги</a
+          ><a href="./pages/pravila1.html">Правила заселения</a
+          ><a href="./pages/pravila2.html">Правила проживания</a
+          ><a href="./pages/ohrana_truda.html">Охрана труда</a>
         </nav>
       </div>
     </footer>
